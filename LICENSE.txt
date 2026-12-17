@@ -1,0 +1,59 @@
+Mythic Hub — Freeware License
+
+Copyright (c) 2026 Mythic Projects. All rights reserved.
+
+Español (la versión en inglés de abajo tiene el mismo contenido).
+
+1. Uso gratuito. Puedes descargar, instalar y usar Mythic Hub gratis, en tantos equipos como
+   quieras, para cualquier fin, incluido tu trabajo profesional.
+
+2. Lo que no está permitido, salvo autorización por escrito de Mythic Projects:
+   a) copiar, modificar, traducir o crear obras derivadas del programa o de su código;
+   b) redistribuir, vender, alquilar, sublicenciar o publicar el programa, en todo o en parte,
+      fuera de los enlaces oficiales de Mythic Projects;
+   c) descompilar, desensamblar o aplicar ingeniería inversa, salvo en la medida en que la ley
+      aplicable lo permita expresamente a pesar de esta limitación;
+   d) eliminar o alterar los avisos de derechos de autor, marcas o licencias.
+
+3. Componentes de terceros. El programa incluye componentes de terceros (por ejemplo Electron
+   y Syncthing) que se rigen por sus propias licencias, recogidas en THIRD_PARTY_NOTICES.txt.
+   Nada en esta licencia limita los derechos que esas licencias te conceden sobre dichos
+   componentes.
+
+4. Tus datos. Tus archivos, tareas y notas son tuyos. El programa no los envía a Mythic
+   Projects ni a terceros; la sincronización funciona solo entre tus equipos, en tu red local.
+
+5. Sin garantía. El programa se ofrece «tal cual», sin garantía de ningún tipo. En la máxima
+   medida permitida por la ley, Mythic Projects no responde de daños ni de pérdidas de datos
+   derivados de su uso. Haz copias de seguridad de lo importante.
+
+6. Esta licencia termina automáticamente si incumples sus condiciones. Se rige por la ley
+   española.
+
+-----------------------------------------------------------------------------------------------
+
+English
+
+1. Free use. You may download, install and use Mythic Hub free of charge, on as many computers
+   as you like, for any purpose, including professional work.
+
+2. Not permitted without written permission from Mythic Projects:
+   a) copying, modifying, translating or creating derivative works of the program or its code;
+   b) redistributing, selling, renting, sublicensing or publishing the program, in whole or in
+      part, outside Mythic Projects' official links;
+   c) decompiling, disassembling or reverse engineering it, except to the extent applicable
+      law expressly permits this notwithstanding this limitation;
+   d) removing or altering copyright, trademark or license notices.
+
+3. Third-party components. The program includes third-party components (such as Electron and
+   Syncthing) governed by their own licenses, listed in THIRD_PARTY_NOTICES.txt. Nothing in
+   this license limits the rights those licenses grant you over those components.
+
+4. Your data. Your files, tasks and notes are yours. The program does not send them to Mythic
+   Projects or third parties; sync works only between your own computers on your local network.
+
+5. No warranty. The program is provided "as is", without warranty of any kind. To the maximum
+   extent permitted by law, Mythic Projects is not liable for damages or data loss arising from
+   its use. Keep backups of what matters.
+
+6. This license ends automatically if you breach its terms. It is governed by Spanish law.

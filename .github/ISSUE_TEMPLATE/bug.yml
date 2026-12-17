@@ -1,0 +1,33 @@
+name: Problema
+description: Algo no funciona como debería
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Versión
+      description: Ajustes › Aplicación
+      placeholder: "1.0.2"
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Sistema
+      options: [Windows, Linux (AppImage), Linux (.pacman)]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Qué ha pasado
+      description: Qué hacías, qué esperabas y qué ha pasado. Una captura ayuda mucho.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Cómo repetirlo
+      placeholder: |
+        1. …
+        2. …
