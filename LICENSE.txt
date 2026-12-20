@@ -15,8 +15,8 @@ Español (la versión en inglés de abajo tiene el mismo contenido).
       aplicable lo permita expresamente a pesar de esta limitación;
    d) eliminar o alterar los avisos de derechos de autor, marcas o licencias.
 
-3. Componentes de terceros. El programa incluye componentes de terceros (por ejemplo Electron
-   y Syncthing) que se rigen por sus propias licencias, recogidas en THIRD_PARTY_NOTICES.txt.
+3. Componentes de terceros. El programa incluye componentes de terceros (por ejemplo Electron)
+   que se rigen por sus propias licencias, recogidas en THIRD_PARTY_NOTICES.txt.
    Nada en esta licencia limita los derechos que esas licencias te conceden sobre dichos
    componentes.
 
@@ -45,9 +45,9 @@ English
       law expressly permits this notwithstanding this limitation;
    d) removing or altering copyright, trademark or license notices.
 
-3. Third-party components. The program includes third-party components (such as Electron and
-   Syncthing) governed by their own licenses, listed in THIRD_PARTY_NOTICES.txt. Nothing in
-   this license limits the rights those licenses grant you over those components.
+3. Third-party components. The program includes third-party components (such as Electron)
+   governed by their own licenses, listed in THIRD_PARTY_NOTICES.txt. Nothing in this license
+   limits the rights those licenses grant you over those components.
 
 4. Your data. Your files, tasks and notes are yours. The program does not send them to Mythic
    Projects or third parties; sync works only between your own computers on your local network.
